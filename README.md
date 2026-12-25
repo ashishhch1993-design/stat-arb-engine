@@ -501,5 +501,5 @@ The author makes no guarantee regarding the accuracy of third-party historical d
 ![STAT-ARB ENGINE Pair Analytics](stat_arb_engine_pair_analytics.png)
 ### Trade Book & Exit Analysis
 
-![STAT-ARB ENGINE Trade Book](trade_book.png)
+![STAT-ARB ENGINE Trade Book](stat_arb_engine_trade_book.png)
 
