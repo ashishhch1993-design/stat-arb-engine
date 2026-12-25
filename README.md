@@ -496,4 +496,7 @@ The author makes no guarantee regarding the accuracy of third-party historical d
 ### Performance Overview
 
 ![STAT-ARB ENGINE Performance Overview](stat_arb_engine_overview.png)
+### Pair Analytics
+
+![STAT-ARB ENGINE Pair Analytics](stat_arb_engine_pair_analytics.png)
 
