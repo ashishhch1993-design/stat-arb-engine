@@ -491,4 +491,9 @@ It is not investment advice, a recommendation to buy or sell securities, or a va
 
 
 The author makes no guarantee regarding the accuracy of third-party historical data or future strategy performance.
+## Dashboard Preview
+
+### Performance Overview
+
+![STAT-ARB ENGINE Performance Overview](stat_arb_engine_overview.png)
 
