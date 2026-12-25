@@ -502,4 +502,7 @@ The author makes no guarantee regarding the accuracy of third-party historical d
 ### Trade Book & Exit Analysis
 
 ![STAT-ARB ENGINE Trade Book](stat_arb_engine_trade_book.png)
+### Research Diagnostics
+
+![STAT-ARB ENGINE Research Diagnostics](research_diagnostics.png)
 
